@@ -12,11 +12,11 @@
 
 ## Sobre mim
 
-- Gosto de pegar um projeto do zero e ir até o fim: banco, API e tela, seja web ou mobile.
-- De vez em quando também me aventuro em análise de dados com Python.
-- Participei da equipe de robótica do campus e fui bolsista num projeto de extensão em que construímos um robô agrícola com Arduino para escolas da zona rural.
-- Meu grupo ganhou o hackathon do campus em 2026 com o StockChef.
-- Estou atrás de estágio ou vaga júnior em desenvolvimento. Se quiser conversar, me chama no LinkedIn ou por e-mail.
+Sou desenvolvedor **Full Stack** e gosto de pegar um projeto do zero e levar até o fim: banco de dados, API e interface, seja web ou mobile. Trabalho principalmente com **React**, **TypeScript**, **Node.js**, **Java com Spring Boot** e **Flutter**, e de vez em quando me aventuro em análise de dados com **Python**.
+
+Me formei em **Tecnologia em Sistemas para Internet** no **Ifes – Campus Santa Teresa** em 2026. Durante o curso participei da **equipe de robótica** do campus e fui **bolsista de extensão** num projeto em que construímos um robô agrícola com Arduino para escolas da zona rural. Com meu grupo, também venci o **hackathon do campus** com o StockChef.
+
+Agora estou atrás de **estágio ou vaga júnior** em desenvolvimento. Se quiser conversar, me chama no LinkedIn ou por e-mail.
 
 ## Tecnologias
 
