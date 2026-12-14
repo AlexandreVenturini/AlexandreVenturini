@@ -1,7 +1,7 @@
 <h1 align="center">Olá, eu sou o Alexandre 👋</h1>
 
 <p align="center">
-  <b>Desenvolvedor Full Stack</b> · Tecnologia em Sistemas para Internet no <b>Ifes – Campus Santa Teresa</b> (conclusão em dez/2026)
+  <b>Desenvolvedor Full Stack</b> · Formado em Tecnologia em Sistemas para Internet pelo <b>Ifes – Campus Santa Teresa</b> (2026)
 </p>
 
 <p align="center">
@@ -12,11 +12,11 @@
 
 ## Sobre mim
 
-Estou terminando Sistemas para Internet no Ifes de Santa Teresa. O que mais gosto é pegar um projeto do zero e ir até o fim: modelar o banco, montar a API e fazer a tela, seja web ou mobile. De vez em quando também me aventuro em análise de dados com Python.
-
-Fora das disciplinas, participei da equipe de robótica do campus e fui bolsista num projeto de extensão em que construímos um robô agrícola com Arduino para levar robótica às escolas da zona rural. Em 2026, meu grupo ganhou o hackathon do campus com o StockChef.
-
-Agora estou atrás de estágio ou vaga júnior em desenvolvimento. Se quiser conversar, é só me chamar no LinkedIn ou por e-mail.
+- Gosto de pegar um projeto do zero e ir até o fim: banco, API e tela, seja web ou mobile.
+- De vez em quando também me aventuro em análise de dados com Python.
+- Participei da equipe de robótica do campus e fui bolsista num projeto de extensão em que construímos um robô agrícola com Arduino para escolas da zona rural.
+- Meu grupo ganhou o hackathon do campus em 2026 com o StockChef.
+- Estou atrás de estágio ou vaga júnior em desenvolvimento. Se quiser conversar, me chama no LinkedIn ou por e-mail.
 
 ## Tecnologias
 
