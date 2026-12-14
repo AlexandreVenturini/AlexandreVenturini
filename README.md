@@ -12,11 +12,11 @@
 
 ## Sobre mim
 
-- 💻 Gosto de construir o sistema inteiro: banco de dados, API, interface web e app mobile.
-- 🏆 Venci o **Hackathon do Ifes Campus Santa Teresa (2026)** com o app **StockChef**.
-- 🤖 Fui bolsista de extensão no projeto **Robô Agrícola como Ferramenta Educacional na Zona Rural**, com Arduino, eletrônica e impressão 3D.
-- 📊 Também trabalho com análise de dados em Python: clustering, detecção de anomalias e visualização.
-- 🔎 Procuro **estágio ou vaga júnior** em desenvolvimento de software, remoto, híbrido ou presencial no ES.
+Estou terminando Sistemas para Internet no Ifes de Santa Teresa. O que mais gosto é pegar um projeto do zero e ir até o fim: modelar o banco, montar a API e fazer a tela, seja web ou mobile. De vez em quando também me aventuro em análise de dados com Python.
+
+Fora das disciplinas, participei da equipe de robótica do campus e fui bolsista num projeto de extensão em que construímos um robô agrícola com Arduino para levar robótica às escolas da zona rural. Em 2026, meu grupo ganhou o hackathon do campus com o StockChef.
+
+Agora estou atrás de estágio ou vaga júnior em desenvolvimento. Se quiser conversar, é só me chamar no LinkedIn ou por e-mail.
 
 ## Tecnologias
 
