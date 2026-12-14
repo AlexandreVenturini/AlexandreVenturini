@@ -66,15 +66,10 @@
 
 | Projeto | O que é | Tecnologias |
 |---|---|---|
-| 📊 [**Vacinação COVID-19 no ES**](https://github.com/AlexandreVenturini/mineracao_dados_covid19) | Mineração de dados em cerca de 2 milhões de registros do OpenDataSUS: K-Means para achar perfis de vacinados e detecção de dias anômalos na campanha. Resultado publicado em artigo no formato SBC. | Python, Pandas, Scikit-learn, GeoPandas |
+| 📊 [**Vacinação COVID-19 no ES**](https://github.com/AlexandreVenturini/mineracao_dados_covid19) | Mineração de dados em cerca de 2 milhões de registros do OpenDataSUS: K-Means para achar perfis de vacinados e detecção de dias anômalos na campanha. Resultados descritos em artigo no formato SBC. | Python, Pandas, Scikit-learn, GeoPandas |
 | ☕ [**Biblioteca API**](https://github.com/AlexandreVenturini/biblioteca-api-persistencia) | API REST de empréstimos de biblioteca com banco versionado por migrations, paginação e filtros dinâmicos, controle de concorrência, 14 regras de negócio, padrão Strategy e erros no formato RFC 9457. | Java 21, Spring Boot, Spring Data JPA, H2, Flyway |
 | 🐾 [**Diagnovetis**](https://github.com/AlexandreVenturini/diagnovetis) | Sistema web de gestão de clínica veterinária: consultas, prontuários, medicamentos, zoonoses e relatórios em PDF. | React, TypeScript, Supabase, Vitest |
 | 🏆 [**StockChef**](https://github.com/AlexandreVenturini/stockchef) | **Vencedor do Hackathon do Ifes.** App que dá baixa automática no estoque de ingredientes a cada lote produzido. | Flutter, Dart, SQLite |
 | 🎬 [**Catálogo de Filmes**](https://github.com/AlexandreVenturini/catalogo-filmes) | API REST com modelagem em MongoDB (embedding e referência), índices e pipelines de agregação. | Node.js, Express, MongoDB |
 | 📦 [**StockFlow**](https://github.com/AlexandreVenturini/stockflow_app) | App de estoque para supermercado com login e dados sincronizados em tempo real. | Flutter, Firebase |
 
-## Estatísticas
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlexandreVenturini&layout=compact&langs_count=8&hide_border=true" alt="Linguagens mais usadas">
-</p>
