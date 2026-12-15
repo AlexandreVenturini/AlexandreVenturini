@@ -16,7 +16,7 @@ Sou desenvolvedor **Full Stack** e gosto de pegar um projeto do zero e levar at�
 
 Me formei em **Tecnologia em Sistemas para Internet** no **Ifes – Campus Santa Teresa** em 2026. Durante o curso participei da **equipe de robótica** do campus e fui **bolsista de extensão** num projeto em que construímos um robô agrícola com Arduino para escolas da zona rural. Com meu grupo, também venci o **hackathon do campus** com o StockChef.
 
-Agora estou atrás de **estágio ou vaga júnior** em desenvolvimento. Se quiser conversar, me chama no LinkedIn ou por e-mail.
+Agora estou atrás de **vaga júnior ou trainee** em desenvolvimento. Se quiser conversar, me chama no LinkedIn ou por e-mail.
 
 ## Tecnologias
 
